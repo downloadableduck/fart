@@ -1,0 +1,8 @@
+{
+  "explosion": {
+    "subtitle": "sound.fart.explosion",
+    "sounds": [
+      "fart:explosion"
+    ]
+  }
+}
