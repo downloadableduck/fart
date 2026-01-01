@@ -1,12 +1,12 @@
-package com.jeff.easyplay;
+package com.jeff.fart;
 
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class EasyPlay implements ModInitializer {
-	public static final String MOD_ID = "easy-play";
+public class fart implements ModInitializer {
+	public static final String MOD_ID = "fart";
 
 	// This logger is used to write text to the console and the log file.
 	// It is considered best practice to use your mod id as the logger's name.

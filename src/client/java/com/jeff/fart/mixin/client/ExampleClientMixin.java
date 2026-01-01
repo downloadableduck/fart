@@ -1,4 +1,4 @@
-package com.jeff.easyplay.mixin.client;
+package com.jeff.fart.mixin.client;
 
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;

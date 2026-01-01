@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "com.jeff.easyplay.mixin",
+	"package": "com.jeff.fart.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"ExampleMixin"
